@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "6yaxzqCDQmil1jAjkgwGE"
+uri = "file://artifacts/st-realty/public/images/hero-res.png"
+type = "image"
+title = "Luxury mansion at dusk"
+
+[[generated]]
+id = "nH4j3i1dvJvQ-lOTtcKUA"
+uri = "file://artifacts/st-realty/public/images/hero-com.png"
+type = "image"
+title = "Modern commercial high-rise"
+
+[[generated]]
+id = "nhOGZgNskO-56Fkee2r6h"
+uri = "file://artifacts/st-realty/public/images/kirk.png"
+type = "image"
+title = "Kirk Schilling portrait"
+
+[[generated]]
+id = "KopQXSCFJ7aB0_s5S1yBp"
+uri = "file://artifacts/st-realty/public/images/team-1.png"
+type = "image"
+title = "Female team member portrait"
+
+[[generated]]
+id = "92KbHrread6wgk2LW9Mkq"
+uri = "file://artifacts/st-realty/public/images/team-2.png"
+type = "image"
+title = "Male team member portrait"
+
+[[generated]]
+id = "hPQiFuf7a78yj7nQaLlGN"
+uri = "file://artifacts/st-realty/public/images/prop-1.png"
+type = "image"
+title = "Luxury living room interior"

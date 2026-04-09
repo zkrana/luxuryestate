@@ -1,0 +1,224 @@
+Create a modern luxury real estate website inspired by the style, layout rhythm, visual confidence, and premium brand feel of the Nike website.
+
+Important:
+Do not copy real estate website layouts.
+Do not make it feel like a normal brokerage site.
+Do not use generic luxury real estate clichés.
+Do not copy Nike branding, logos, wording, or products.
+Use Nike only as the guide for layout, pacing, visual hierarchy, emotional impact, and overall feel.
+Translate that energy into a seller focused luxury real estate brand.
+
+Core objective:
+This website must be built to win sellers.
+Every page, headline, section, and call to action should speak to a homeowner who wants to sell for the highest possible price and with the strongest execution.
+The messaging should not feel like the brokerage is bragging for the sake of bragging.
+It should always connect back to why the seller benefits from hiring this team.
+
+Brand positioning:
+This is not about “we are amazing” in a hollow way.
+This is about making the seller feel:
+my home will be marketed better
+my property will stand out more
+more of the right buyers will see it
+more competition will be created
+my price will be pushed higher
+my deal will be handled more aggressively and intelligently
+my home will sell faster and stronger because of this team
+
+Brand voice:
+Bold
+Clear
+Confident
+Modern
+Seller focused
+Minimal
+Emotionally strong
+Not fluffy
+Not cheesy
+Not corporate
+Not generic luxury
+Not overly self congratulatory
+
+Messaging direction:
+Use the following style of seller focused messaging throughout the site:
+
+YOUR HOME HAS A CEILING. OUR JOB IS TO PUSH THROUGH IT
+
+Sell your property for more with ST Proprietary Marketing
+
+Sold in 12 days and $150K over asking
+
+ST Proprietary Marketing and negotiation is next level
+
+Highest priced sale in San Clemente
+
+ST Proprietary Marketing maximizes your sale price
+
+Highest price per square foot sale
+
+ST Proprietary Marketing gets your deal done fast
+
+Important messaging rule:
+Every claim must be framed around the seller benefit.
+Do not present achievements as empty trophies.
+Present them as proof of why a seller hires this team.
+The message should always answer:
+Why does this matter to me as the seller?
+How does this help me make more money?
+How does this help me sell faster?
+How does this help my property stand out?
+
+Design direction:
+Use large full width hero sections
+Use oversized bold typography
+Use strong image driven storytelling
+Use clean white, black, charcoal, and soft neutral tones
+Use sharp spacing and high contrast layouts
+Use a highly editorial, premium feel
+Use minimal but powerful copy
+Use subtle motion and hover effects
+Use modern transitions and scroll based reveals
+Make the site feel aspirational, cinematic, powerful, and culturally current
+The experience should feel more like a premium brand launch than a normal real estate website
+
+Avoid:
+typical agent site layouts
+MLS search portal feel
+stock luxury brokerage styling
+soft beige generic mansion branding
+busy pages full of weak copy
+anything that feels like a template
+
+Site structure:
+Build these pages:
+1. Home / Residential
+2. Commercial
+3. Meet Kirk Schilling
+4. Meet the Team
+
+Global design system:
+Create a consistent design system across all pages with:
+bold modern sans serif typography
+large section padding
+full bleed imagery
+clean grid based layouts
+minimal top navigation
+strong call to action buttons
+modern card components
+refined hover states
+smooth scrolling
+mobile responsive design
+sticky header
+fast loading layout
+subtle animations only where they strengthen the premium feel
+
+Homepage / Residential page:
+This should feel like the flagship seller conversion page.
+It should immediately communicate that this team helps homeowners sell for more by marketing homes better than anyone else.
+
+Include:
+a large cinematic hero section with a bold seller focused headline
+a short powerful subheadline
+a primary CTA for sellers
+a secondary CTA
+a section explaining why most homes hit a ceiling and how this team pushes past it
+a section about ST Proprietary Marketing
+a section showing broad exposure plus precise buyer targeting
+a section explaining that the right marketing creates stronger emotional buyer response and higher offers
+a bold results section with examples like sold fast, sold over asking, highest sale, highest price per square foot
+a section for signature listings or featured properties presented like premium launches
+a section on negotiation and deal execution
+a strong seller credibility section
+a clean strong footer
+
+Important homepage messaging examples:
+YOUR HOME HAS A CEILING. OUR JOB IS TO PUSH THROUGH IT
+Most homes get exposure. Very few get marketed in a way that creates pressure, emotion, and competition.
+We make sure your property is seen by everyone who could buy it and stands out to those most likely to act.
+That is how stronger offers happen.
+That is how price gets pushed.
+That is why sellers hire us.
+
+Commercial page:
+Keep the same premium brand system, but adapt the messaging toward owners, investors, and commercial sellers.
+This page should feel strategic, sharp, and high value.
+Focus on:
+marketing commercial assets effectively
+positioning opportunities clearly
+attracting the right buyers
+driving stronger pricing and cleaner execution
+Use a high confidence, seller benefit oriented tone.
+
+Meet Kirk Schilling page:
+This page should feel like a premium profile feature, not a standard bio.
+The message should support why a seller would trust him with a major asset.
+Include:
+strong portrait driven hero
+clear positioning statement
+experience
+approach
+results
+philosophy
+Make him feel sharp, trusted, experienced, direct, and high performing.
+Avoid cheesy bio language.
+Keep the focus on how his approach benefits the seller.
+
+Meet the Team page:
+Make this feel elevated and modern.
+It should reinforce that the seller is hiring a serious team, not just one person.
+Include:
+team intro hero
+grid of team members with premium visual treatment
+hover interactions
+specialties and short sharp positioning blurbs
+clean presentation
+The point is to make the seller feel that every part of the sale is being handled by specialists.
+
+Copywriting rules:
+Write headlines and sections that are short, powerful, and seller driven.
+Avoid generic phrases like:
+exceptional service
+tailored solutions
+white glove experience
+trusted advisors
+luxury lives here
+
+Use language more like:
+More eyes on your property is not enough. You need the right buyers to care.
+Marketing should not just announce your listing. It should create demand.
+The goal is not just to sell. The goal is to push the outcome.
+Your property deserves more than standard exposure.
+The difference between a good sale and a great one is how the property is positioned, launched, and negotiated.
+
+Functionality:
+Use React with a clean component structure
+Use Tailwind CSS for styling
+Use Framer Motion for subtle animation
+Make it fully responsive
+Use reusable components
+Use modern image sections with placeholder luxury real estate photography
+Use clean seller focused CTA buttons
+Do not build a property search portal
+Focus on brand, storytelling, listings presentation, and lead conversion for sellers
+
+Visual translation from Nike:
+Take inspiration from Nike in these ways:
+strong hero image first approach
+bold typography over imagery
+big visual storytelling blocks
+clean editorial spacing
+powerful section transitions
+minimal navigation
+high confidence brand voice
+campaign style layout adapted into property marketing and seller conversion
+
+Real estate translation:
+Treat listings like premium launches
+Treat the seller’s home like a brand worthy of attention
+Treat marketing like the mechanism that creates stronger buyer response
+Treat results as proof for the seller, not as vanity metrics
+
+Final instruction:
+This should feel like Nike’s confidence, clarity, and visual power translated into a luxury real estate brand built to win listings and convert sellers.
+It should not feel sporty, streetwear, or ecommerce.
+It should feel premium, modern, bold, and seller obsessed.

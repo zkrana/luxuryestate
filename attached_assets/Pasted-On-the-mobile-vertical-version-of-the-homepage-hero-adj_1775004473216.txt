@@ -1,0 +1,53 @@
+On the mobile vertical version of the homepage hero, adjust the content positioning so it matches the tighter composition shown in the reference image.
+
+Issue:
+Right now, on phone screens in portrait orientation, the hero text block sits too high on the image and too much content is visible at once. The second button (“View Commercial”) is showing without the user needing to scroll. That is not the desired layout.
+
+What I want:
+On mobile portrait only, move the hero content block lower toward the bottom of the image.
+The headline, supporting text, and primary button should sit lower on the banner.
+The layout should feel more anchored to the lower portion of the hero image.
+
+Important mobile behavior:
+Only the top button should be visible on initial load.
+The second button (“View Commercial”) should sit below the fold so the user has to scroll slightly to see it.
+Do not shrink the text to achieve this.
+Do not compress spacing in a cheap way.
+Instead, push the entire content block downward and preserve a premium, intentional layout.
+
+Design intent:
+The first screen on mobile should show:
+logo/header at top
+hero image
+headline lower on the image
+subtext below
+primary CTA visible
+second CTA not yet visible
+
+In other words:
+The hero should feel taller and more cinematic on mobile.
+The content should sit lower.
+The user should not see both buttons immediately.
+
+Implementation guidance:
+For mobile portrait breakpoints only:
+increase the vertical height of the hero section if needed
+align hero content closer to the bottom
+add more top spacing above the text block
+add more bottom padding within the hero content area if needed
+ensure the content is vertically positioned lower within the hero
+keep the desktop and tablet layout unchanged
+
+Technical suggestion:
+On mobile only, use a min-height closer to full screen or slightly taller than the current layout.
+Use flex or absolute positioning so the hero content is bottom-aligned rather than centered too high.
+The content block should be visually weighted toward the bottom third of the hero image.
+
+Do not change:
+desktop layout
+overall typography style
+button styling
+brand look and feel
+
+Goal:
+When viewing the homepage on a phone in portrait orientation, the first screen should feel clean and cinematic, with the headline and top CTA lower on the image, and the second button should require a slight scroll to appear.

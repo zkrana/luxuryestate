@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "ST Luxury Real Estate"
+version = "1.0.0"
+id = "artifacts/st-realty"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22008
+
+[services.development]
+run = "pnpm --filter @workspace/st-realty run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/st-realty", "run", "build" ]
+publicDir = "artifacts/st-realty/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22008"
+BASE_PATH = "/"
